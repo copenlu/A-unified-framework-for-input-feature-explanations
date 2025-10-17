@@ -1,0 +1,16 @@
+handlers:
+  bert-base-uncased:
+    name: hf-head-layer-head-importance
+    data_loader_params:
+      name: bert-base-uncased
+      batchsz: 1
+    tokenizer_params:
+      name: bert-base-uncased
+    model_params:
+      name: bert-base-uncased
+    id_2_label:
+      0: entailment
+      1: neutral
+      2: contradiction
+    layer: 11
+    head_importance: -1
